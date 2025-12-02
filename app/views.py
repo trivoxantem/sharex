@@ -21,6 +21,7 @@ def generate_six_digit_code():
 
 # Home page
 def home(request):
+    x = 2.0
     return render(request, 'index.html')
 
 
@@ -102,3 +103,4 @@ def download_link(request, uuid):
     return render(request, 'download.html', {
         'file': shared.file
     })
+
